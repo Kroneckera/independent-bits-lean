@@ -1,0 +1,12 @@
+independent-bits-lean: formal Lean 4 libraries accompanying Monotone Functions of Independent Bits
+Copyright 2026 Aleksandr Zimin
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and
+Mathlib (https://github.com/leanprover-community/mathlib4), both under the Apache License,
+Version 2.0, and Mathlib's dependencies. The build tool fetches Mathlib and its dependencies from
+their public repositories at the revisions pinned in lake-manifest.json.
+
+Author: Aleksandr Zimin. The Lean text and the documents in this project were prepared with the
+help of AI models: Claude (Anthropic), GPT (OpenAI), and Gemini (Google).

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "MrdpChallenge",
+  "solution_module": "Mrdp",
+  "theorem_names": [
+    "Mrdp.rePredImpliesDioph",
+    "Mrdp.diophImpliesREPred",
+    "Mrdp.hilbertTenth",
+    "Mrdp.hilbertTenthUniform",
+    "Mrdp.hilbertTenthUniformNat",
+    "Mrdp.hatamiNorineLemma51",
+    "Mrdp.Jones.jonesNineUnknowns",
+    "Mrdp.Jones.jonesUniversalPair",
+    "Mrdp.Jones.jonesNineUnknownsPair",
+    "Mrdp.Jones.fourteenUnknownsPair"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

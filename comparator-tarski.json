@@ -1,0 +1,19 @@
+{
+  "challenge_module": "TarskiChallenge",
+  "solution_module": "Tarski.Main",
+  "theorem_names": [
+    "Tarski.tarskiSeidenberg",
+    "Tarski.existsAlgebraicPoint",
+    "Tarski.tarskiSeidenbergRealClosed",
+    "Tarski.effectiveQE",
+    "Tarski.realTheoryDecidable",
+    "Tarski.realClosedTransfer",
+    "Tarski.positivstellensatz"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

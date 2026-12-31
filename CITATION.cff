@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "independent-bits-lean: Formal Lean 4 libraries for Monotone Functions of Independent Bits"
+message: "If you use this formalization, please cite it using this metadata."
+type: software
+authors:
+  - family-names: Zimin
+    given-names: Aleksandr
+license: Apache-2.0
+repository-code: "https://github.com/Kroneckera/independent-bits-lean"
+abstract: >-
+  Six unified Lean 4 libraries (BernoulliCube, ComputableAnalysis, Mrdp, Tarski, PosetLaws, and
+  Percolation) built on Mathlib v4.37.0, together with the Book umbrella module checking every
+  formal declaration cited in the monograph Monotone Functions of Independent Bits.

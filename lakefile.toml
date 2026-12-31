@@ -1,0 +1,56 @@
+name = "independentbits"
+srcDir = "src"
+defaultTargets = ["BernoulliCube", "ComputableAnalysis", "Mrdp", "Tarski", "PosetLaws", "Percolation", "Book"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "BernoulliCube"
+
+[[lean_lib]]
+name = "ComputableAnalysis"
+
+[[lean_lib]]
+name = "Mrdp"
+
+[[lean_lib]]
+name = "Tarski"
+
+[[lean_lib]]
+name = "PosetLaws"
+leanOptions = {weak.linter.mathlibStandardSet = false}
+
+[[lean_lib]]
+name = "Percolation"
+
+[[lean_lib]]
+name = "Book"
+
+[[lean_lib]]
+name = "MrdpChallenge"
+srcDir = ".."
+
+[[lean_lib]]
+name = "TarskiChallenge"
+srcDir = ".."
+
+[[lean_lib]]
+name = "PosetLawsChallenge"
+srcDir = ".."
+leanOptions = {weak.linter.mathlibStandardSet = false}
+
+[[lean_lib]]
+name = "PercolationChallenge"
+srcDir = ".."
+
+[[lean_lib]]
+name = "IndependentBitsChallenge"
+srcDir = ".."
